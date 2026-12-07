@@ -1,0 +1,16 @@
+[project]
+name = "sqb"
+version = "0.0.1"
+description = "Prototype scheduler for a heterogeneous quantum cloud (single- and multi-QPU placement)"
+requires-python = ">=3.10"
+dependencies = ["pandas", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sqb"]

@@ -1,0 +1,32 @@
+/.venv
+/.idea
+
+/results
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging and build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Local environments and configuration
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# OS files
+desktop.ini
+Thumbs.db
+.DS_Store
